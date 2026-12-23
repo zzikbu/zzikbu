@@ -1,6 +1,6 @@
 <div align="center">
 
-| App | Name | Organization | Store | Framework |
+| App | Name | Type | Store | Framework |
 |:---:|:---:|:---:|:---:|:---:|
 | <img width="60" src="https://avatars.githubusercontent.com/u/370401141?s=96&v=4" alt="금계부"> | **금계부** | Personal | <a href="https://apps.apple.com/kr/app/id6826442393"><img height="50" src="https://raw.githubusercontent.com/zzikbu/zzikbu/81c389dee196d7b66946733354501ec2f0bca346/app-store.svg" alt="App Store"></a><br><a href="https://play.google.com/store/apps/details?id=com.goldlog"><img height="50" src="https://raw.githubusercontent.com/zzikbu/zzikbu/81c389dee196d7b66946733354501ec2f0bca346/google-play.svg" alt="Play Store"></a> | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) |
 | <img width="60" src="https://github.com/user-attachments/assets/8786913d-039d-40f7-8b0f-42f6bbae936c" alt="비교장"> | **비교장** | Personal | <a href="https://apps.apple.com/kr/app/id6812375888"><img height="50" src="https://raw.githubusercontent.com/zzikbu/zzikbu/81c389dee196d7b66946733354501ec2f0bca346/app-store.svg" alt="App Store"></a><br><a href="https://play.google.com/store/apps/details?id=com.bigyojang"><img height="50" src="https://raw.githubusercontent.com/zzikbu/zzikbu/81c389dee196d7b66946733354501ec2f0bca346/google-play.svg" alt="Play Store"></a> | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) |
